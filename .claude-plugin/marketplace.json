@@ -1,0 +1,12 @@
+{
+  "name": "investigation-game",
+  "description": "Detective cases you investigate by chatting",
+  "owner": { "name": "prathamnawal" },
+  "plugins": [
+    {
+      "name": "detective",
+      "source": "./plugins/detective",
+      "description": "Start a detective case, investigate in 10 moves, then accuse"
+    }
+  ]
+}
