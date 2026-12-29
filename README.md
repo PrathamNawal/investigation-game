@@ -2,7 +2,7 @@
 
 A detective game you play by chatting with Claude.
 
-**Status:** connection test. There are no cases yet.
+**Status:** in testing. One case. The server is not live yet.
 
 ## Try it
 
@@ -11,7 +11,7 @@ A detective game you play by chatting with Claude.
 3. Add the **Detective** plugin. Connect its **casefile** connector if asked.
 4. Start a new chat and say `Start a detective case`.
 
-A working setup replies with a six-character desk code.
+A working setup opens a case with its story and a board of people, places and records.
 
 In Claude Code:
 
