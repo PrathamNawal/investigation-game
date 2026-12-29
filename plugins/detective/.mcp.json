@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "casefile": {
+      "type": "http",
+      "url": "https://detective-server-eywb.onrender.com/mcp"
+    }
+  }
+}
