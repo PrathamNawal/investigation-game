@@ -2,7 +2,7 @@
 
 A detective game you play by chatting with Claude.
 
-**Status:** in testing. One case. The server is not live yet.
+**Status:** early test with one case. The first reply can take about a minute while the server wakes up.
 
 ## Try it
 
